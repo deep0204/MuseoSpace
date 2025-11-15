@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MuseoSpace - Virtual Art Exhibition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section id="page-lobby" class="active">
+        <div class="lobby-content">
+            <h1 class="lobby-title">MuseoSpace</h1>
+            <p class="lobby-intro">An immersive virtual art exhibition. [cite: 190]</p>
+            <button id="start-tour-btn" class="cta-button">Start the Tour [cite: 193]</button>
+        </div>
+        <div class="lobby-visuals">
+            <div id="stars1"></div>
+            <div id="stars2"></div>
+            <div id="stars3"></div>
+        </div>
+        <button id="music-toggle-btn" class="music-toggle">Music: Off</button>
+        <audio id="ambient-music" src="audio/ambient.mp3" loop></audio>
+    </section>
+
+    <section id="page-gallery">
+        <header class="gallery-header">
+            <h2>The Exhibition</h2>
+            <nav class="gallery-nav">
+                <a href="#collection-renaissance">Renaissance</a>
+                <a href="#collection-abstract">Abstract</a>
+                <a href="#collection-modern">Modern</a>
+            </nav>
+        </header>
+
+        <div id="gallery-main">
+             <section id="collection-renaissance" class="collection-section">
+                <h3>Renaissance</h3>
+                <div class="artwork-grid">
+                    </div>
+             </section>
+             <section id="collection-abstract" class="collection-section">
+                <h3>Abstract</h3>
+                <div class="artwork-grid">
+                    </div>
+             </section>
+             <section id="collection-modern" class="collection-section">
+                <h3>Modern</h3>
+                <div class="artwork-grid">
+                    </div>
+             </section>
+        </div>
+        
+            <section id="page-feedback">
+        <div class="feedback-container">
+            <h2>Visitor Reflection</h2>
+            <p>We value your thoughts on the exhibition.</p>
+            <form id="feedback-form">
+                <div class="form-group">
+                    <label for="visitor-name">Name:</label>
+                    <input type="text" id="visitor-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="visitor-email">Email:</label>
+                    <input type="email" id="visitor-email" name="email" required> </div>
+                <div class="form-group">
+                    <label for="visitor-favorite">Favorite Artwork:</label>
+                    <select id="visitor-favorite" name="favorite">
+                        <option value="">Select an artwork...</option>
+                        </select>
+                </div>
+                <div class="form-group">
+                    <label for="visitor-comments">Comments:</label>
+                    <textarea id="visitor-comments" name="comments" rows="5"></textarea>
+                </div>
+                <button type="submit" class="cta-button">Submit Feedback</button>
+                <button type="button" id="restart-tour-btn" class="cta-button secondary">Restart Tour [cite: 210]</button>
+            </form>
+        </div>
+    </section>
+    </section>
+
+
+
+    <div id="artwork-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modal-img" src="" alt="Artwork"> </div>
+                <div class="modal-details">
+                    <h2 id="modal-title"></h2>
+                    <h4 id="modal-artist"></h4>
+                    <p><strong>Year:</strong> <span id="modal-year"></span></p>
+                    <p><strong>Medium:</strong> <span id="modal-medium"></span></p>
+                    <hr>
+                    <p><strong>Curator Notes:</strong></p>
+                    <p id="modal-desc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="feedback-success-modal" class="modal">
+        <div class="modal-content small-modal">
+            <span class="modal-close">&times;</span>
+            <h3>Thank You!</h3>
+            <p id="feedback-success-message"></p>
+        </div>
+    </div>
+
+
+    <script src="artworks.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
